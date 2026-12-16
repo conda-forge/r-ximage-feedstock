@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: r-ximage
@@ -11,10 +11,10 @@ source:
   url:
     - ${{ cran_mirror }}/src/contrib/ximage_${{ version }}.tar.gz
     - ${{ cran_mirror }}/src/contrib/Archive/ximage/ximage_${{ version }}.tar.gz
-  sha256: b20a5cb8b1d0855913222b3e045e14c302f0d62bace29af27c218e640950e11e
+  sha256: 81be1b12cc9e141e288d034df839074c06108adb85623b386b20dbc31e9b23e4
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   script: ${{ R }} CMD INSTALL --build .
 
